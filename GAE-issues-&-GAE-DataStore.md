@@ -9,7 +9,7 @@ The data being stored in the GAE Datastore are Name/ID, firstname ,lastname, pic
 
 /***
 | __Column Name__         | __Description__ |
-
+|-------------------------|------------------|
 | Name/ID                 | unique id(key) being generated for each entry into the table| 
 
 | Firstname & Lastname   | Name of user posting tweet| 
