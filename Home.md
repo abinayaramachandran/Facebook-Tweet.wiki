@@ -3,6 +3,7 @@ Project 1 :  Social Web Portal on GAE using GAE Datastore.
 Introduction and Purpose :
 
 Application Name - Facebook-Tweet
+
 URL - 
 
 Facebook-Tweet is a Social Network Application on Facebook similar to twitter.
@@ -26,7 +27,7 @@ GitHub commit screenshot
 
 
 Interface
-Home.jsp : JSP page showing the main page of the application, which allows users to enter the tweet, post the tweet and send the tweet as a message. This page also retrieves tweets of a particular user and displays it and allows the user to delete if needed. It also displays tweets which are popular of all the users.
+twitter.jsp : JSP page showing the main page of the application, which allows users to enter the tweet, post the tweet and send the tweet as a message. This page also retrieves tweets of a particular user and displays it and allows the user to delete if needed. It also displays tweets which are popular of all the users.
 
 Friends.jsp
 
