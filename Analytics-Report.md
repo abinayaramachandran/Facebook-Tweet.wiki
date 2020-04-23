@@ -8,4 +8,5 @@ There are two different kind of setup we have done to set up client and server s
 The following steps shows the step by step client side analytics setup:
 Step 1: Sign into the analytics account using the url: analytics.google.com
 Step 2 : Being an admin, create an account.
+![](https://github.com/abinayaramachandran/Facebook-Tweet/blob/master/tmp/1.png)
 
