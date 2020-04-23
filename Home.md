@@ -29,7 +29,7 @@ GitHub repository screenshot
 
 GitHub commit screenshot
 
-https://user-images.githubusercontent.com/61173798/80116405-c81a8500-853a-11ea-9d85-4ddf519db022.PNG
+![https://user-images.githubusercontent.com/61173798/80116405-c81a8500-853a-11ea-9d85-4ddf519db022.PNG](https://user-images.githubusercontent.com/61173798/80116405-c81a8500-853a-11ea-9d85-4ddf519db022.PNG)
 
 Interface
 tweet.jsp :Is a JSP page showing the main page of the application, which allows users to enter the tweet, post the tweet and send the tweet as a message. This page also retrieves tweets of a particular user and displays it and allows the user to delete if needed. It also displays tweets which are popular of all the users.
