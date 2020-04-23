@@ -18,18 +18,3 @@ The main purpose of this application is to learn about Facebook apis and Google 
 Engine and few of its features. This application helped our group members to explore about the
 queries used in Datastore and various plugins available on facebook like sharing and sending messages to friends through our application.
 
-DESCRIPTION OF CODE & GITHUB REPOSITORY
-
-GitHub repository screenshot
-
-![https://user-images.githubusercontent.com/61173798/80116272-9e615e00-853a-11ea-8102-26bed58b6188.png](https://user-images.githubusercontent.com/61173798/80116272-9e615e00-853a-11ea-8102-26bed58b6188.png)
-
-GitHub commit screenshot
-
-![https://user-images.githubusercontent.com/61173798/80116405-c81a8500-853a-11ea-9d85-4ddf519db022.PNG](https://user-images.githubusercontent.com/61173798/80116405-c81a8500-853a-11ea-9d85-4ddf519db022.PNG)
-
-
-
-
-
-
