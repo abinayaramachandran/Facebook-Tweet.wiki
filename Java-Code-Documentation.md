@@ -3,6 +3,9 @@ Java Doc
 URL to index page of java Doc -[http://csweb01.csueastbay.edu/~zj2583/doc/](http://csweb01.csueastbay.edu/~zj2583/doc/)
 
 
+The document is attached in repository as "doc"
+
+
 Java Classes Used 
 
 1.FBTweetServlet
