@@ -10,7 +10,7 @@
 
 **tweet.jsp** :Is a JSP page showing the main page of the application, which allows users to enter the tweet, post the tweet and send the tweet as a message. This page also retrieves tweets of a particular user and displays it and allows the user to delete if needed. It also displays tweets which are popular of all the users.
 
-**friendstweet.jsp **: This JSP page displays all the tweets posted by the user’s friends except for the tweets of user.
+**friendstweet.jsp ** : This JSP page displays all the tweets posted by the user’s friends except for the tweets of user.
 
 **getmytweet.jsp** : This JSP page displays any tweet when clicked on it and the count of how many times it has been viewed and the date and time that tweet was created.
 
