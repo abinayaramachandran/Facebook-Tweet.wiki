@@ -4,7 +4,8 @@ GAE ISSUES AND GAE DATASTORE:
 
 We did not face any issues using the Google App Engine. We created a project on GAE and deployed our project from eclipse to the project in GAE and could find that the project is working completely after being deployed to GAE.
 
-**Part 2 **
+****Part 2 ****:
+
 The data being stored in the GAE Datastore are Name/ID, firstname ,lastname, picture, status,timestamp, visited count, user_id
 
 
