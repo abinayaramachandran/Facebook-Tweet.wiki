@@ -52,7 +52,7 @@ When there are many active users and hitting multiple pages tracking information
 ### Metric 2: Audience->behaviour-> new vs returning
 ## 1.2.a: metric 2- provide a graphs/plots/visualizations:
 Depicts Overall view of “Audience”
-
+# 
 
 
 
