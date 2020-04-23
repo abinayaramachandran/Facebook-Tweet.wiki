@@ -25,7 +25,7 @@ DESCRIPTION OF CODE & GITHUB REPOSITORY
 
 GitHub repository screenshot
 
-https://user-images.githubusercontent.com/61173798/80116272-9e615e00-853a-11ea-8102-26bed58b6188.png
+![https://user-images.githubusercontent.com/61173798/80116272-9e615e00-853a-11ea-8102-26bed58b6188.png](https://user-images.githubusercontent.com/61173798/80116272-9e615e00-853a-11ea-8102-26bed58b6188.png)
 
 GitHub commit screenshot
 
