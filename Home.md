@@ -3,9 +3,14 @@ Project 1 :  Social Web Portal on GAE using GAE Datastore.
 Introduction and Purpose :
 
 Application Name - Facebook-Tweet
+
 URL - https://apps.facebook.com/501150787223875
+
 JavaDoc URL - http://csweb01.csueastbay.edu/~zj2583/doc/
-LINK TO YOUTUBE VIDEO: 
+
+Link To Youtube URL -
+
+Javacode Doc is attached as doc folder in githubrepository 
 
 Facebook-Tweet is a Social Network Application on Facebook similar to twitter.
 It uses Facebook APIs to implement this application. 
