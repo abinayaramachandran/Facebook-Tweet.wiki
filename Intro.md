@@ -4,7 +4,7 @@
 
 **Application Name - Facebook-Tweet**
 
-URL - https://apps.facebook.com/501150787223875
+Facebook app URL - https://apps.facebook.com/501150787223875
 
 JavaDoc URL - http://csweb01.csueastbay.edu/~zj2583/doc/
 
