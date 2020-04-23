@@ -16,16 +16,17 @@ Step 3: Account details setup by filling “account name”
 ![](https://github.com/abinayaramachandran/Facebook-Tweet/blob/master/tmp/2.png)
 
 Step 4: Choose the analytics for web application.
-https://github.com/abinayaramachandran/Facebook-Tweet/blob/master/tmp/3.png
+![](https://github.com/abinayaramachandran/Facebook-Tweet/blob/master/tmp/3.png)
 
 Step 5: Fill in the website name and for the website url- inserted our facebook application URL.
-https://github.com/abinayaramachandran/Facebook-Tweet/blob/master/tmp/4.png
+![](https://github.com/abinayaramachandran/Facebook-Tweet/blob/master/tmp/4.png)
 
 Step 6: After the setup, website tracking information can be seen in tracking code under admin, like tracking id and the piece of code should be added in all our .jsp pages. The tracking id is the one which links  application to analytics account.
-https://github.com/abinayaramachandran/Facebook-Tweet/blob/master/tmp/5.png
+![](https://github.com/abinayaramachandran/Facebook-Tweet/blob/master/tmp/5.png)
+Step 7: After connection, we will be able to see our application under an analytics a
+ccount.
 
-Step 7: After connection, we will be able to see our application under an analytics account.
-https://github.com/abinayaramachandran/Facebook-Tweet/blob/master/tmp/6.png
+![](https://github.com/abinayaramachandran/Facebook-Tweet/blob/master/tmp/6.png)
 
 Google Analytics: Server-side implementation:
 Create src/main/java/com/google/appengine/analytics/tracking/ in the project and now create java class file with name GoogleAnalyticsTracking copy and paste the code present in the link below.
@@ -33,7 +34,7 @@ https://github.com/GoogleCloudPlatform/appengine-googleanalytics-java/blob/maste
 
 ### Metric 1: Realtime->content
 ## 1.1.a: metric 1- provide a graphs/plots/visualizations:
-https://github.com/abinayaramachandran/Facebook-Tweet/blob/master/tmp/7.png
+![](https://github.com/abinayaramachandran/Facebook-Tweet/blob/master/tmp/7.png)
 
 ## 1.1.b: Interpret the metric 1's trends:
 This metric provides below information
