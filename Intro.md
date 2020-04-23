@@ -37,10 +37,6 @@ getmytweet.jsp : This JSP page displays any tweet when clicked on it and the cou
 
 toptweet.jsp : This JSP page displays the tweets created by the user’s friends in the order of most viewed tweets first and the least viewed at the last. Here tweets are sorted in descending order according to their view count.
 
-direct_tweet.jsp:
-
-
-
 GaeStoreServlet : This java servlet allows to make a connection with the datastore, to create an entity and set properties to that entity via the information collected from the user from the http request made by the user. This property is set to the entity through the doGet method of the servlet.
 
 FBTweetServlet : This java servlet is to set the content type in which the response needs to be received from the http request made by the user.
