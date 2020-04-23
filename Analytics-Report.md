@@ -6,7 +6,55 @@ There are two different kind of setup we have done to set up client and server s
 
 ### Google Analytics: Client-side implementation:
 The following steps shows the step by step client side analytics setup:
+
 Step 1: Sign into the analytics account using the url: analytics.google.com
+
 Step 2 : Being an admin, create an account.
 ![](https://github.com/abinayaramachandran/Facebook-Tweet/blob/master/tmp/1.png)
+
+Step 3: Account details setup by filling “account name”
+![](https://github.com/abinayaramachandran/Facebook-Tweet/blob/master/tmp/2.png)
+
+Step 4: Choose the analytics for web application.
+https://github.com/abinayaramachandran/Facebook-Tweet/blob/master/tmp/3.png
+
+Step 5: Fill in the website name and for the website url- inserted our facebook application URL.
+https://github.com/abinayaramachandran/Facebook-Tweet/blob/master/tmp/4.png
+
+Step 6: After the setup, website tracking information can be seen in tracking code under admin, like tracking id and the piece of code should be added in all our .jsp pages. The tracking id is the one which links  application to analytics account.
+https://github.com/abinayaramachandran/Facebook-Tweet/blob/master/tmp/5.png
+
+Step 7: After connection, we will be able to see our application under an analytics account.
+https://github.com/abinayaramachandran/Facebook-Tweet/blob/master/tmp/6.png
+
+Google Analytics: Server-side implementation:
+Create src/main/java/com/google/appengine/analytics/tracking/ in the project and now create java class file with name GoogleAnalyticsTracking copy and paste the code present in the link below.
+https://github.com/GoogleCloudPlatform/appengine-googleanalytics-java/blob/master/src/main/java/com/google/appengine/analytics/tracking/GoogleAnalyticsTracking.java
+
+### Metric 1: Realtime->content
+## 1.1.a: metric 1- provide a graphs/plots/visualizations:
+https://github.com/abinayaramachandran/Facebook-Tweet/blob/master/tmp/7.png
+
+## 1.1.b: Interpret the metric 1's trends:
+This metric provides below information
+Number of active users at the point of time - In our case, there were 6 active users using our application.
+Number of page views per minute in the form of bar chart - when multiple users using it shows at that minute how many pages have been viewed.
+Number of page views per second in the form of bar chart.
+Name of the active pages with page title and count of pageviews for each page at the point of time- In our case, we can know friends tweet page (means 2 users are viewing friends tweets ) and 1 user is seeing top tweets. 
+Name of the active pages with their page title with number of pageviews for each page in the last 30 mins from that point of time.
+The above information provides a number of active users using our application along with the active pages with a number of hits. It also provides information on active pages on our facebook app for last 30 mins with their page titles and number of hits per each page.
+All this information is useful for a developer to understand what are the pages that are being viewed most and at what time.
+## 1.1.c: limitations of metric
+When there are many active users and hitting multiple pages tracking information is hard as it keeps on updating. Real time is limited to only page view options.
+
+
+### Metric 2: Audience->behaviour-> new vs returning
+## 1.2.a: metric 2- provide a graphs/plots/visualizations:
+Depicts Overall view of “Audience”
+
+
+
+
+
+
 
