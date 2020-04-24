@@ -1,7 +1,7 @@
 # Analytics Report
 
 ## section 1= Google Analytics.
-A summary of implemented both client and server side analytic options:
+A summary of implementation both client and server side analytic options:
 There are two different kind of setup we have done to set up client and server side analytics. Client side we have to set up an admin account and integrate our app. Whereas for the server side the standard code we have to add in our code.
 
 ### Google Analytics: Client-side implementation:
