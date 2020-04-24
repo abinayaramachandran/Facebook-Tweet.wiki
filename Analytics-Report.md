@@ -38,13 +38,20 @@ https://github.com/GoogleCloudPlatform/appengine-googleanalytics-java/blob/maste
 
 ## 1.1.b: Interpret the metric 1's trends:
 This metric provides below information
-Number of active users at the point of time - In our case, there were 6 active users using our application.
-Number of page views per minute in the form of bar chart - when multiple users using it shows at that minute how many pages have been viewed.
-Number of page views per second in the form of bar chart.
-Name of the active pages with page title and count of pageviews for each page at the point of time- In our case, we can know friends tweet page (means 2 users are viewing friends tweets ) and 1 user is seeing top tweets. 
-Name of the active pages with their page title with number of pageviews for each page in the last 30 mins from that point of time.
+ * Number of active users at the point of time - In our case, there were 6 active users using our application.
+ * Number of page views per minute in the form of bar chart - when multiple users using it shows at that minute 
+   how many pages have been viewed.
+ * Number of page views per second in the form of bar chart.
+ * Name of the active pages with page title and count of pageviews for each page at the point of time- In our 
+   case, we can know friends tweet page (means 2 users are viewing friends tweets ) and 1 user is seeing top 
+   tweets. 
+ * Name of the active pages with their page title with number of pageviews for each page in the last 30 mins from 
+   that point of time.
+
 The above information provides a number of active users using our application along with the active pages with a number of hits. It also provides information on active pages on our facebook app for last 30 mins with their page titles and number of hits per each page.
+
 All this information is useful for a developer to understand what are the pages that are being viewed most and at what time.
+
 ## 1.1.c: limitations of metric
 When there are many active users and hitting multiple pages tracking information is hard as it keeps on updating. Real time is limited to only page view options.
 
