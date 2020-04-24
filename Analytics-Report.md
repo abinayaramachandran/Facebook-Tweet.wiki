@@ -137,6 +137,13 @@ By the metrics both Google Analytics and Facebook Analytics offers also in terms
 
 ### Favourite metric in Google Analytics : Realtime-> Locations
 This metric gives the cities of users, derived from IP addresses. Additionally we can also know the users Geo location based on the countries of website users, the region of users and Latitude, Longitude. We actually knew which part of cities interested in using our application. Well in future this can be used to enhance the interest of people's mindsets of cities to grab more number of users to hit our application.
+![](https://github.com/abinayaramachandran/Facebook-Tweet/blob/master/tmp/16.png)
+
+### Favourite metric in Facebook Analytics : Active Users-> Average Session Length
+Average Session Length: Shows the average amount of time unique users spend on our application per session. The metric can be viewed for Hour, Monthly and Daily. However we liked seeing the session length of hours as in the below picture. So for our application we could easily know how long the users used our application. Based on the session length we can speculate the information like to add extra feature to have users stay longer so the longer session can be noted for future analytics.
+![](https://github.com/abinayaramachandran/Facebook-Tweet/blob/master/tmp/last.png)
+
+
 
  
 
