@@ -110,8 +110,9 @@ Unique user--Hourly
 ![](https://github.com/abinayaramachandran/Facebook-Tweet/blob/master/tmp/13.png)
 
 ## 2.1.b: Interpret the metric 1's trends:
-    The view of this chart shows the number of unique users, also known as active users, who are using our facebook application.
+The view of this chart shows the number of unique users, also known as active users, who are using our facebook application.
 This metric helps us to understand at what time period in a day/week/month are people using our application at maximum.
+
 ## 2.1.c: limitations of metric 1:
 With this metric we can get knowledge about the time range unique users are using this app the most. But at the time we cannot predict that there would be a high number of generic users at that point in the future.
 
