@@ -80,6 +80,69 @@ At a particular point of time we cannot specifically find the number of new user
 ## 1.3.a: metric 3- provide a graphs/plots/visualizations:
 ![](https://github.com/abinayaramachandran/Facebook-Tweet/blob/master/tmp/10.png)
 
+## 1.3.b: Interpret the metric 3's trends:
+The above metric depicts how long the user is using our application. The bar graph above provides the below information.
+  * For each length of a session in seconds, a session lasts as long as there is continued activity, it gives the sessions and pageviews. Where session is the total number of Sessions within the date range. A session is the period time a user is actively engaged with our web app. All usage data (Screen Views, Events, Ecommerce, etc.) is associated with a session.
+  * Pageviews is the total number of pages viewed. Repeated views of a single page are counted. In our case, there are a total 86 page views from all users and 20% of page views are from returning users.
+
+This metric is mainly useful for understanding marketing strategy and application development features.   It gives a number of seconds the session lasts. With the help of this metric it helps developers to understand and make changes to application features/pages to retain and engage users for more time in the website.
+
+## 1.3.c: limitations of metric 3:
+This metric gives an idea on the number of sessions in the duration but it did not specifically mention on what page did the user spend time on. Specific information in timely manners can be viewed.
+
+# section 2= Facebook Analytics
+Facebook developers account has an easy step of analytics and the option directly can be viewed in application developer account. Our app page-> View Analytics button on the top right corner. 
+![](https://github.com/abinayaramachandran/Facebook-Tweet/blob/master/tmp/11.png)
+
+Overview of our application can be seen like this. 
+![](https://github.com/abinayaramachandran/Facebook-Tweet/blob/master/tmp/12.png)
+
+### Metric 1- Growth Metrics-> Active Users : Last 24 hours->Unique User
+## 2.1.a: metric 1- provide a graphs/plots/visualizations:
+Unique user--Hourly
+![](https://github.com/abinayaramachandran/Facebook-Tweet/blob/master/tmp/13.png)
+
+## 2.1.b: Interpret the metric 1's trends:
+    The view of this chart shows the number of unique users, also known as active users, who are using our facebook application.
+This metric helps us to understand at what time period in a day/week/month are people using our application at maximum.
+## 2.1.c: limitations of metric 1:
+With this metric we can get knowledge about the time range unique users are using this app the most. But at the time we cannot predict that there would be a high number of generic users at that point in the future.
+
+### Metric 2- engagement metric: Active users by hour
+## 2.2.a: metric 2- provide a graphs/plots/visualizations:
+![](https://github.com/abinayaramachandran/Facebook-Tweet/blob/master/tmp/14.png)
+
+## 2.2.b: Interpret the metric 2's trends: 
+
+Each cell shows the number of people that used our application by hour on a particular day. All data is shown in the time zone specified in our Settings. The cell is colored in varied shades depending upon the number of users at that particular time. In our case, 12am depicts the most active hour of our application.
+This metric is useful to know the number of people who use our application on a particular day in an hourly manner. The traffic can be controlled by seeing the timely manner management.
+
+## 2.2.c: limitations of metric 2:
+
+With this metric we can get a knowledge about the time range active users are using this app the most. But at the time we cannot predict that there would be a high number of generic users at that point in the future. It doesn't specify the location at which hours more number of users are using.
+
+### Metric 3- Sessions->Metric : Average Session Length:
+## 2.3.a: metric 3- provide a graphs/plots/visualizations:
+![](https://github.com/abinayaramachandran/Facebook-Tweet/blob/master/tmp/15.png)
+
+## 2.3.b: Interpret the metric 3's trends:
+Shows the average amount of time unique users spend on our application per session. Session length is calculated by taking the time of the last event logged in a session and subtracting the time of the first event logged in the session. In our case, the highest average session lasts 45.8minutes at 4pm.
+This metric is useful to understand the time that users are spending on our app each time they visit our app. It helps us to know how much time users are spending time on being on our application. Helps to enhance our application with adding other features to attract users to use our application.
+
+## 2.3.c: limitations of metric 3:
+This metric shows the average time spent on the product but it's not specific to which page or feature of our application. The in-depth feature to know session has average users to login.
+
+## section 3: compare Google & Facebook analytics
+By the metrics both Google Analytics and Facebook Analytics offers also in terms of view and its dimensions we think Google Analytics  has a much broader spectrum of customizations with full-flavoured metrics. For enhanced checking like comparing returning vs new user i was able to customize the comparison model of graph plot with putting all my own conditions which i needed to know for my application, so google analytics allows custom models. Whereas with Facebook Analytics it gives us the basic metric attributes, but it doesn’t let us expand a lot of that nor customize the model based on our customer dimension. It’s not really something that can be used as a stand alone tool to analyze our application. Well for basic application Facebook Analytics is best to use because Google analytics are free to use only for limited time.
+
+### Favourite metric in Google Analytics : Realtime-> Locations
+This metric gives the cities of users, derived from IP addresses. Additionally we can also know the users Geo location based on the countries of website users, the region of users and Latitude, Longitude. We actually knew which part of cities interested in using our application. Well in future this can be used to enhance the interest of people's mindsets of cities to grab more number of users to hit our application.
+
+ 
+
+
+
+
 
    
 
