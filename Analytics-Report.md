@@ -52,10 +52,35 @@ When there are many active users and hitting multiple pages tracking information
 ### Metric 2: Audience->behaviour-> new vs returning
 ## 1.2.a: metric 2- provide a graphs/plots/visualizations:
 Depicts Overall view of “Audience”
-# 
+![](https://github.com/abinayaramachandran/Facebook-Tweet/blob/master/tmp/8.png)
+
+Depicts the New vs Returning user behaviour graph for day and table
+![](https://github.com/abinayaramachandran/Facebook-Tweet/blob/master/tmp/9.png)
+
+## 1.2.b: interpret the metric 2's trends:
+This metric provides comparison between new user and returning user. Metrics depict the following information.
+* It provides a number of users in day- In our case, the more number of users using the application in the later part of day(around night time). 
+* 33.3% of returned users have been using application and the other 70% are new users.
+* Comparison between new users and returning users for the below metrics.
+   1. Sessions: Total number of Sessions within the date range. A session is the period time a user is actively engaged with your website, app, etc. All usage data (Screen Views, Events, Ecommerce, etc.) is associated with a session.
+   2. Bounce Rate: The percentage of single-page sessions in which there was no interaction with the page. A bounced session has a duration of 0 seconds.
+   3. Page/Session: Pages/Session (Average Page Depth) is the average number of pages viewed during a session. Repeated views of a single page are counted.
+   4. Average Session Duration:  The average length of the session.
+   5. Goal Conversion Rate: The sum of all individual goal conversion rates.
+   6. Goal Completions: The sum of all individual goal conversion rates.
+   7. Goal Value: Total Goal Value is the total value produced by goal conversions on your site. This value is calculated by multiplying the number of goal conversions by the value that you assigned to each goal.
+
+The above information is used in our facebook app to understand the new user and returning user by using the metrics provided. This metric is generally helpful to understand new visitors and returning visitors for their site by using the above values. It gives the speculation of how users use the application timely, and in which time more number traffics can be occured.
 
 
+## 1.2.c: limitations of metric 2
+At a particular point of time we cannot specifically find the number of new users as the returning users count is already added to the new user count.
+
+### Metric 3 : Audience-> behaviour -> engagement
+## 1.3.a: metric 3- provide a graphs/plots/visualizations:
+![](https://github.com/abinayaramachandran/Facebook-Tweet/blob/master/tmp/10.png)
 
 
+   
 
 
